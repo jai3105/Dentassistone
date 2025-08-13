@@ -31,7 +31,7 @@ const ProcedureInfoDisplay: React.FC<{ info: ProcedureInfo; illustrations: Recor
                         </div>
                     </div>
                 ))}
-            </ol>
+            </div>
         </div>
         <div>
             <h3 className="flex items-center gap-3 text-2xl font-bold text-text-primary-dark mb-3"><CheckCircle className="text-brand-primary" /> Aftercare</h3>
